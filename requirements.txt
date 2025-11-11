@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn
+python-multipart
+# Core AI and machine learning libraries
+torch
+torchvision
+# Hugging Face libraries for AI models
+diffusers
+transformers
+accelerate
+# Image processing
+Pillow
+# Note: ffmpeg is also a system dependency. Most cloud hosts (like Render)
+# have it pre-installed. If running locally, you may need to install it separately.
